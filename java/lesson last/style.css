@@ -1,0 +1,27 @@
+body{
+    margin: 1px;
+    font-family:'Courier New', Courier, monospace;
+    background :red;
+    bottom: 20px solid blue;
+}
+.navigation{
+    background:fixed;
+    border-top:2px solid darkred;
+    padding:12px 40px !important;
+
+
+}
+.navigation-link{
+    text-decoration:none;
+    font-size:14px;
+    font-weight:500;
+    color:darkred !important;
+}
+.navigation-link:hover{
+    color:blue !important;
+
+}
+.con{
+    width:200px;
+    height: 20px;
+}
